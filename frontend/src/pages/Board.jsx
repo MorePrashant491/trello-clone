@@ -129,7 +129,7 @@ const Column = ({ status, children, moveTask }) => {
 const styles = {
   container: {
     padding: "20px",
-    background: "#f4f6f8",
+    background: "#7eb4ea",
     minHeight: "100vh",
   },
 
@@ -140,7 +140,7 @@ const styles = {
   },
 
   column: {
-    background: "#ebecf0",
+    background: "#85ebd7",
     padding: "15px",
     borderRadius: "12px",
     width: "300px",

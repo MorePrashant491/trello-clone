@@ -108,7 +108,7 @@ const styles = {
   sidebar: {
     width: "220px",
     background: "#2d3748",
-    color: "#fff",
+    color: "#a1cbf8",
     padding: "20px",
     display: "flex",
     flexDirection: "column",
@@ -118,7 +118,7 @@ const styles = {
   main: {
     flex: 1,
     padding: "30px",
-    background: "#f4f6f8",
+    background: "#a8cdf3",
   },
 
   title: {

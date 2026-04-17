@@ -52,11 +52,11 @@ const styles = {
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
-    background: "#f4f6f8",
+    background: "#a1cbf5",
   },
   card: {
     padding: "30px",
-    background: "#fff",
+    background: "#ebcbcb",
     borderRadius: "10px",
     display: "flex",
     flexDirection: "column",

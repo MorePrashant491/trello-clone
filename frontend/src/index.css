@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
-  background: #f4f6f8;
+  background: #06080a;
 }
 
 /* Input Styling */
@@ -18,7 +18,7 @@ button {
   padding: 10px 15px;
   border: none;
   border-radius: 8px;
-  background: #5a67d8;
+  background: #787b98;
   color: white;
   cursor: pointer;
   transition: 0.3s;

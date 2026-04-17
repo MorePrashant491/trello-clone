@@ -46,7 +46,7 @@ const styles = {
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
-    background: "linear-gradient(135deg, #667eea, #764ba2)",
+    background: "linear-gradient(135deg, #95d5ec, #a17bc7)",
   },
   card: {
     padding: "40px",
